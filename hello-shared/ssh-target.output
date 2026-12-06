@@ -1,0 +1,13 @@
+Script started, output log file is '/dev/stdout'.
+mrob@rpi4:~$ Script started on 2026-12-05 23:43:14-08:00 [<not executed on terminal>]
+mrob@rpi4:~$ ./hello
+./hello
+Hello from a shared library!
+Hello from a shared library!
+mrob@rpi4:~$ mrob@rpi4:~$ exit
+exit
+exit
+exit
+
+Script done on 2026-12-05 23:43:23-08:00 [COMMAND_EXIT_CODE="0"]
+Script done.
